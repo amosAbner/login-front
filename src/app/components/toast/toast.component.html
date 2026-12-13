@@ -1,0 +1,12 @@
+<!-- Componente de Toast (Notificação) -->
+@if (isVisible) {
+<div class="toast" [ngClass]="type" @toastAnimation>
+  <!-- Exibe a mensagem da notificação -->
+  <span>{{ message }}</span>
+
+  <!-- Botão para fechar a notificação -->
+  <button mat-icon-button (click)="hideToast()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+}
